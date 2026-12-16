@@ -1,0 +1,18 @@
+flutter_native_splash:
+  # iPhone: full 1MedCall splash art at launch
+  color: "#000000"
+  background_image_ios: assets/branding/launch.png
+
+  # Android (older versions): padded icon centered on black
+  image_android: assets/branding/icon_padded.png
+
+  # Android 12+: system shows the icon in a circle on black
+  android_12:
+    image: assets/branding/icon_padded.png
+    color: "#000000"
+    icon_background_color: "#000000"
+
+  ios: true
+  android: true
+  web: false
+  fullscreen: false

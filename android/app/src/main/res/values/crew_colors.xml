@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 1MedCall gold, used to tint the alert icon -->
+    <color name="crew_gold">#F5B70A</color>
+</resources>
